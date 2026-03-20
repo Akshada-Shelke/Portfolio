@@ -13,7 +13,7 @@ export default function Home() {
 
       
       <h2 className="text-lg mb-2">
-        Hi! I'm <span className="font-semibold">Akshada 👋</span>
+        Hi! I'm <span className="font-semibold">Akshada </span>
       </h2>
 
       

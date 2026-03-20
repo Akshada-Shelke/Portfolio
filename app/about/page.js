@@ -6,7 +6,7 @@ export default function About() {
 
         <p className="text-gray-600">
           I'm a frontend developer focused on creating clean and user-friendly interfaces.
-          Currently learning Next.js and improving my skills every day.I know languages like HTML,CSS,Javascript
+          Currently learning Next.js and improving my skills every day. I know languages like HTML, CSS, and Javascript.
         </p>
       </div>
     </div>
